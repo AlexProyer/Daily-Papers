@@ -9,6 +9,7 @@ Reportes diarios de papers científicos seleccionados por relevancia e impacto p
 
 | Fecha | Reporte General | Reporte Filtrado |
 |-------|----------------|-----------------|
+| 2026-12-10 | [Reporte General](2026-12-10_general.md) | [Reporte Filtrado](2026-12-10_filtrado.md) |
 | 2026-12-08 | [Reporte General](2026-12-08_general.md) | [Reporte Filtrado](2026-12-08_filtrado.md) |
 | 2026-12-06 | [Reporte General](2026-12-06_general.md) | [Reporte Filtrado](2026-12-06_filtrado.md) |
 | 2026-12-05 | [Reporte General](2026-12-05_general.md) | [Reporte Filtrado](2026-12-05_filtrado.md) |
@@ -38,7 +39,6 @@ Reportes diarios de papers científicos seleccionados por relevancia e impacto p
 | 2026-11-09 | [Reporte General](2026-11-09_general.md) | [Reporte Filtrado](2026-11-09_filtrado.md) |
 | 2026-11-08 | [Reporte General](2026-11-08_general.md) | [Reporte Filtrado](2026-11-08_filtrado.md) |
 | 2026-11-07 | [Reporte General](2026-11-07_general.md) | [Reporte Filtrado](2026-11-07_filtrado.md) |
-| 2026-11-06 | [Reporte General](2026-11-06_general.md) | [Reporte Filtrado](2026-11-06_filtrado.md) |
 
 ---
 
